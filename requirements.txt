@@ -1,0 +1,5 @@
+# No external runtime dependencies — the matching engine uses only the
+# Python standard library.
+
+# Development / testing extras
+pytest>=7.0
